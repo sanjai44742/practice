@@ -1,0 +1,11 @@
+emp_id|emp_name|dept|salary|location
+1001|Arun|IT|60000|Chennai
+1002|Vijay|HR|45000|Mumbai
+1003|John|Finance|70000|Delhi
+1004|Meena|IT|65000|Chennai
+1005|David|Admin|40000|Pune
+1006|Rani|HR|50000|Bangalore
+1007|Karthik|IT|80000|Chennai
+1008|Priya|Finance|75000|Delhi
+1009|Raj|Admin|42000|Hyderabad
+1010|Deepa|IT|90000|Chennai
