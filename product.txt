@@ -1,0 +1,10 @@
+prod_id|prod_name|category|price|stock
+P101|Laptop|Electronics|65000|25
+P102|Mouse|Electronics|500|200
+P103|Keyboard|Electronics|1200|150
+P104|Chair|Furniture|3500|50
+P105|Table|Furniture|7000|20
+P106|Mobile|Electronics|25000|40
+P107|Printer|Electronics|15000|15
+P108|Fan|Appliance|3000|60
+P109|AC|Appliance|45000|10
