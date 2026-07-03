@@ -1,0 +1,11 @@
+cust_id|cust_name|city|age|balance
+101|John|Chennai|32|5000
+102|Mary|Mumbai|28|7000
+103|David|Delhi|45|12000
+104|Sara|Chennai|38|9000
+105|James|Pune|25|3000
+106|Priya|Bangalore|30|15000
+107|Ravi|Chennai|41|20000
+108|Anita|Hyderabad|27|4500
+109|Kumar|Delhi|36|11000
+110|Neha|Mumbai|29|8000
